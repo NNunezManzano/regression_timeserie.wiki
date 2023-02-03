@@ -11,17 +11,17 @@ This wiki explain the content of this repository and an approach of how should i
 
 Contenido src.
 
-### data.py
-explicacion
+- ### data.py
+      explicacion
 
-### feature_engineering.py
-explicacion
+- ### feature_engineering.py
+      explicacion
 
-### modelo.py
-explicacion
+- ### modelo.py
+      explicacion
 
-### multistep.py
-explicacion
+- ### multistep.py
+      explicacion
 
 
 
